@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+
+  themes: all;
+}
+
+/* Optionnel : tu peux ajouter ici des styles globaux si besoin */
+* {
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
